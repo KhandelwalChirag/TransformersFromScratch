@@ -5,7 +5,7 @@ It provides an educational, modular implementation for understanding the core bu
 
 ---
 
-## 📘 Features
+## Features
 
 - Full **Encoder-Decoder** architecture built manually using `torch.nn` modules  
 - Implements:
@@ -19,7 +19,7 @@ It provides an educational, modular implementation for understanding the core bu
 
 ---
 
-## 🧩 File Structure
+## File Structure
 
 ```
 transformers.ipynb      # Jupyter Notebook implementing the Transformer from scratch
@@ -27,7 +27,7 @@ transformers.ipynb      # Jupyter Notebook implementing the Transformer from scr
 
 ---
 
-## ⚙️ Requirements
+## Requirements
 
 To run the notebook, install the following dependencies:
 
@@ -42,7 +42,7 @@ pip install torch torchvision torchaudio --extra-index-url https://download.pyto
 
 ---
 
-## 🚀 Usage
+## Usage
 
 1. Open the notebook:
    ```bash
@@ -56,7 +56,7 @@ pip install torch torchvision torchaudio --extra-index-url https://download.pyto
 
 ---
 
-## 📊 Visualization
+## Visualization
 
 The notebook includes **Altair**-based visualizations to monitor:
 - Training loss and learning rate schedules  
@@ -64,7 +64,7 @@ The notebook includes **Altair**-based visualizations to monitor:
 
 ---
 
-## 🧠 Learning Goals
+## Learning Goals
 
 This implementation is ideal for:
 - Understanding each component of the Transformer model
@@ -73,7 +73,7 @@ This implementation is ideal for:
 
 ---
 
-## 🧾 References
+## References
 
 - Vaswani et al. (2017), _Attention Is All You Need_
 - [PyTorch Documentation](https://pytorch.org/docs/stable/index.html)
@@ -81,12 +81,12 @@ This implementation is ideal for:
 
 ---
 
-## 🖋️ Author
+## Author
 
 Developed as an educational example demonstrating the inner workings of Transformer models using PyTorch.
 
 ---
 
-## 🪪 License
+## License
 
 This project is released under the **MIT License**.
